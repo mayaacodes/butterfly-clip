@@ -10,7 +10,7 @@ The butterfly claw clip was modeled in Onshape, including the central electronic
 ### Electronics Schematic
 The electronics use a Seeed Studio XIAO ESP32-C3 microcontroller, an OLED display, two servo motors, and a push button.
 
-![KiCad Schematic](images/kicad-schematic.png)
+![KiCad Schematic](Screenshot 2026-11-28 030646.webp)
 
 ### Prototype
 ![Butterfly Clip Prototype](images/prototype.png)
